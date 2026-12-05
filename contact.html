@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Contact Jasmine Quiambao to find your ideal property in the Greater Toronto Area.">
+
+    <title>Contact | The Quiambao Collection</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="site-header">
+
+        <nav class="nav-container">
+
+            <a href="index.html" class="logo">
+                THE QUIAMBAO
+                <span>COLLECTION</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="listings.html">Properties</a>
+                <a href="sitemap.html">Sitemap</a>
+                <a href="contact.html" class="nav-cta" aria-current="page">Get in Touch</a>
+            </nav>
+
+        </nav>
+
+    </header>
+
+
+    <!-- CONTACT FORM PAGE -->
+    <main>
+
+        <section class="contact-section" data-navbar="light">
+
+            <div class="contact-heading">
+
+                <p class="eyebrow">LET'S CONNECT</p>
+
+                <h1>Find Your Place.</h1>
+
+                <p>
+                    Tell Jasmine a little about what you're looking for.
+                    Whether you're searching for your first home,
+                    a condominium, or your next investment,
+                    we're here to help you find the right property.
+                </p>
+
+            </div>
+
+
+            <!-- PROPERTY INQUIRY FORM -->
+            <form class="contact-form"
+                action="mailto:jasmine@thequiambaocollection.example"
+                method="post"
+                enctype="text/plain">
+
+                <h2>Your Information</h2>
+
+                <div class="form-grid">
+
+                    <!-- First Name -->
+                    <div class="form-group">
+                        <label for="first-name">First Name</label>
+
+                        <input
+                            type="text"
+                            id="first-name"
+                            name="First Name"
+                            placeholder="Enter your first name"
+                            autocomplete="given-name"
+                            required>
+                    </div>
+
+
+                    <!-- Last Name -->
+                    <div class="form-group">
+                        <label for="last-name">Last Name</label>
+
+                        <input
+                            type="text"
+                            id="last-name"
+                            name="Last Name"
+                            placeholder="Enter your last name"
+                            autocomplete="family-name"
+                            required>
+                    </div>
+
+
+                    <!-- Phone -->
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="Phone Number"
+                            placeholder="(416) 555-0123"
+                            autocomplete="tel"
+                            required>
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="Email"
+                            placeholder="example@email.com"
+                            autocomplete="email"
+                            required>
+                    </div>
+
+                </div>
+
+
+                <hr>
+
+                <h2>Property Preferences</h2>
+
+                <div class="form-grid">
+
+                    <!-- Property Type -->
+                    <div class="form-group">
+                        <label for="property-type">Type of Property</label>
+
+                        <select id="property-type"
+                            name="Property Type"
+                            required>
+
+                            <option value="">Select property type</option>
+                            <option value="House">House</option>
+                            <option value="Condominium">Condominium</option>
+
+                        </select>
+                    </div>
+
+
+                    <!-- Bedrooms -->
+                    <div class="form-group">
+                        <label for="bedrooms">Number of Bedrooms</label>
+
+                        <select id="bedrooms"
+                            name="Number of Bedrooms"
+                            required>
+
+                            <option value="">Select bedrooms</option>
+                            <option value="1">1 Bedroom</option>
+                            <option value="2">2 Bedrooms</option>
+                            <option value="3">3 Bedrooms</option>
+                            <option value="4">4 Bedrooms</option>
+                            <option value="5+">5 or More Bedrooms</option>
+
+                        </select>
+                    </div>
+
+
+                    <!-- Bathrooms -->
+                    <div class="form-group">
+                        <label for="bathrooms">Number of Bathrooms</label>
+
+                        <select id="bathrooms"
+                            name="Number of Bathrooms"
+                            required>
+
+                            <option value="">Select bathrooms</option>
+                            <option value="1">1 Bathroom</option>
+                            <option value="2">2 Bathrooms</option>
+                            <option value="3">3 Bathrooms</option>
+                            <option value="4">4 Bathrooms</option>
+                            <option value="5+">5 or More Bathrooms</option>
+
+                        </select>
+                    </div>
+
+
+                    <!-- Price Range -->
+                    <div class="form-group">
+                        <label for="price-range">Preferred Price Range</label>
+
+                        <select id="price-range"
+                            name="Price Range"
+                            required>
+
+                            <option value="">Select price range</option>
+                            <option value="Under $500,000">Under $500,000</option>
+                            <option value="$500,000 - $750,000">$500,000 - $750,000</option>
+                            <option value="$750,000 - $1,000,000">$750,000 - $1,000,000</option>
+                            <option value="$1,000,000 - $1,500,000">$1,000,000 - $1,500,000</option>
+                            <option value="Over $1,500,000">Over $1,500,000</option>
+
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <!-- Additional Comments -->
+                <div class="form-group comments-group">
+
+                    <label for="comments">
+                        Additional Comments or Preferences
+                    </label>
+
+                    <textarea
+                        id="comments"
+                        name="Additional Comments"
+                        rows="6"
+                        placeholder="Tell us more about your ideal property, preferred location, or any other requirements..."></textarea>
+
+                </div>
+
+
+                <!-- Submit Button -->
+                <button type="submit" class="primary-button">
+                    SUBMIT INQUIRY
+                </button>
+
+                <p class="form-note">
+                    Thank you for your interest in The Quiambao Collection.
+                    Jasmine looks forward to connecting with you.
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div>
+                <h2 class="logo">
+                    THE QUIAMBAO
+                    <span>COLLECTION</span>
+                </h2>
+
+                <p>A place to belong. A legacy to build.</p>
+            </div>
+
+            <div>
+                <h3>Explore</h3>
+                <p><a href="index.html">Home</a></p>
+                <p><a href="listings.html">Properties</a></p>
+                <p><a href="sitemap.html">Sitemap & Credits</a></p>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>Toronto, Ontario, Canada</p>
+                <p>
+                    <a href="mailto:jasmine@thequiambaocollection.example">
+                        Email Jasmine
+                    </a>
+                </p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                &copy; 2026 The Quiambao Collection.
+                Academic Project Demonstration.
+            </p>
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
