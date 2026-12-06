@@ -1397,3 +1397,15 @@ a:focus-visible {
     width: 100%;
     height: 100%;
 }
+
+/* BACK TO PROPERTIES LINK*/
+.back-link {
+    display: block;
+    margin-top: 20px;
+    color: var(--charcoal);
+    text-decoration: underline;
+}
+
+.back-link: hover{
+    color: var(--taupe);
+}
