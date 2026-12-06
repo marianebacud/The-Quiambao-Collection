@@ -14,6 +14,7 @@
     --taupe: #B5A18A;
     --charcoal: #292825;
     --white: #FFFFFF;
+    --taupe-dark: #7A6650;
     --text: #55524D;
 
     --heading-font: 'Playfair Display', serif;
@@ -132,7 +133,7 @@ a {
 }
 
 .eyebrow {
-    color: var(--taupe);
+    color: var(--taupe-dark);
     font-size: 0.8rem;
     font-weight: 600;
     letter-spacing: 3px;
@@ -306,8 +307,8 @@ a {
 
 /* 11. Footer */
 .site-footer {
-    background-color: var(--charcoal);
-    color: var(--white);
+    background-color: var(--sand);
+    color: var(--charcoal);
     padding: 55px 8% 25px;
 }
 
@@ -319,15 +320,20 @@ a {
 }
 
 .site-footer a {
-    color: var(--sand);
+    color: var(--charcoal);
+}
+
+.site-footer a: hover {
+    color: var(--taupe-dark);
+    text-decoration: underline;
 }
 
 .footer-bottom {
-    border-top: 1px solid #55524D;
+    border-top: 1px solid var(--taupe);
     margin-top: 35px;
     padding-top: 20px;
     font-size: 0.8rem;
-    color: var(--sand);
+    color: var(--text);
 }
 
 /* 12. Accessibility */
@@ -419,7 +425,7 @@ a:focus-visible {
 
 /* Navbar when viewing a dark section */
 .site-header.dark-navbar {
-    background-color: #B5A18A;
+    background-color: #e5dccf;
     transition: background-color 0.3s ease;
 }
 
@@ -984,6 +990,7 @@ a:focus-visible {
 }
 
 .thumbnail {
+    background: none;
     flex: 0 0 120px;
     height: 85px;
     padding: 0;
@@ -1001,6 +1008,10 @@ a:focus-visible {
     border-color: var(--taupe);
 }
 
+.thumbnail:focus-visible {
+    outline: 3px solid var(--taupe-dark);
+    outline-offset: 2px;
+}
 /* FULL PHOTO COLLAGE */
 
 .photo-collage {
@@ -1100,7 +1111,7 @@ a:focus-visible {
 /* PROPERTY HIGHLIGHTS CARD */
 
 .property-highlights-card {
-    background-color: #a48770;
+    background-color: #6F5A47;
     color: #FFFFFF;
     padding: 35px;
 }
@@ -1131,7 +1142,7 @@ a:focus-visible {
 }
 
 .highlight-item span {
-    color: #E5DCCF;
+    color: #F6F2EB;
     font-size: 13px;
     text-align: right;
 }
@@ -1150,7 +1161,7 @@ a:focus-visible {
 }
 
 .property-intro .property-highlights-card {
-    background-color: #a48770;
+    background-color: #6F5A47;
     padding: 35px;
 }
 
@@ -1263,7 +1274,7 @@ a:focus-visible {
 .listing-location {
     font-size: 0.7rem;
     letter-spacing: 2px;
-    color: var(--taupe);
+    color: var(--taupe-dark);
     margin-bottom: 10px;
 }
 
@@ -1406,6 +1417,26 @@ a:focus-visible {
     text-decoration: underline;
 }
 
-.back-link: hover{
+.back-link:hover {
     color: var(--taupe);
+}
+
+/* Spacing (replaces <br> tags) */
+.property-link {
+    display: inline-block;
+    margin-top: 16px;
+}
+
+.testimonial-card strong {
+    display: block;
+    margin-top: 16px;
+}
+
+.property-grid + .center {
+    margin-top: 50px;
+}
+
+.cta-section .primary-button,
+.property-contact .primary-button {
+    margin-top: 25px;
 }
