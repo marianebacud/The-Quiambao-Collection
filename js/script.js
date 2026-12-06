@@ -27,7 +27,13 @@ const thumbnails = document.querySelectorAll(".thumbnail");
 const previousButton = document.querySelector(".carousel-arrow.previous");
 const nextButton = document.querySelector(".carousel-arrow.next");
 
-let currentPhoto = 0;
+let currentPhoto = Array.from(thumbnails).findIndex(
+    thumbnail => thumbnail.classList.contains("active")
+);
+
+if (currentPhoto === -1) {
+    currentPhoto = 0;
+}
 
 function showPhoto(index) {
 
