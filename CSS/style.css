@@ -1160,3 +1160,240 @@ a:focus-visible {
         gap: 30px;
     }
 }
+
+/* ========================================
+   PROPERTY LISTINGS PAGE
+======================================== */
+
+.listings-hero {
+    text-align: center;
+    padding: 100px 8% 75px;
+    background-color: var(--ivory);
+}
+
+.listings-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 400;
+    margin: 15px 0;
+}
+
+.listings-hero > p:last-child {
+    max-width: 650px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: var(--text);
+}
+
+.listings-section {
+    padding-top: 70px;
+    padding-bottom: 100px;
+}
+
+.listings-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 40px;
+    gap: 20px;
+}
+
+.listing-count {
+    color: var(--text);
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+.listings-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.listing-card {
+    background-color: var(--white);
+    border: 1px solid var(--sand);
+    display: flex;
+    flex-direction: column;
+}
+
+.listing-image {
+    position: relative;
+    height: 280px;
+    overflow: hidden;
+}
+
+.listing-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.listing-card:hover .listing-image img {
+    transform: scale(1.04);
+}
+
+.listing-status {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    background-color: var(--ivory);
+    color: var(--charcoal);
+    padding: 9px 14px;
+    font-size: 0.7rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.sold-status {
+    background-color: var(--charcoal);
+    color: var(--white);
+}
+
+.listing-content {
+    padding: 27px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.listing-location {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    color: var(--taupe);
+    margin-bottom: 10px;
+}
+
+.listing-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.55rem;
+    font-weight: 400;
+    line-height: 1.35;
+    margin-bottom: 10px;
+}
+
+.listing-address {
+    color: var(--text);
+    font-size: 0.85rem;
+    margin-bottom: 18px;
+}
+
+.listing-price {
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.listing-rental-price {
+    font-size: 0.85rem;
+    color: var(--text);
+    margin-bottom: 15px;
+}
+
+.listing-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 15px;
+    border-top: 1px solid var(--sand);
+    border-bottom: 1px solid var(--sand);
+    padding: 15px 0;
+    margin: 12px 0 18px;
+}
+
+.listing-details span {
+    font-size: 0.75rem;
+    color: var(--text);
+}
+
+.listing-description {
+    font-size: 0.9rem;
+    line-height: 1.7;
+    color: var(--text);
+    margin-bottom: 25px;
+}
+
+.listing-button {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: var(--charcoal);
+    border: 1px solid var(--charcoal);
+    padding: 14px 12px;
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+    margin-top: auto;
+    transition: 0.3s ease;
+}
+
+.listing-button:hover {
+    background-color: var(--charcoal);
+    color: var(--white);
+}
+
+.listings-contact {
+    background-color: var(--ivory);
+    padding: 90px 8%;
+}
+
+.listings-contact > p:not(.eyebrow) {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    line-height: 1.8;
+    color: var(--text);
+}
+
+
+/* ========================================
+   RESPONSIVE LISTINGS PAGE
+======================================== */
+
+@media (max-width: 1000px) {
+
+    .listings-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .listings-hero {
+        padding: 70px 6% 55px;
+    }
+
+    .listings-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .listings-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .listing-image {
+        height: 250px;
+    }
+
+}
+/* Clickable property names */
+
+.listing-title-link {
+    color: var(--charcoal);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.listing-title-link:hover {
+    color: var(--taupe);
+}
+
+/* Clickable property images */
+
+.listing-image a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
