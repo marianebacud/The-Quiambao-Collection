@@ -323,7 +323,7 @@ a {
     color: var(--charcoal);
 }
 
-.site-footer a: hover {
+.site-footer a:hover {
     color: var(--taupe-dark);
     text-decoration: underline;
 }
